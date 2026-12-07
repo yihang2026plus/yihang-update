@@ -1,7 +1,1 @@
-{
-  "version": "3.13.7",
-  "file": "YihangAssistant_v3.13.7.apk",
-  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.13.7/YihangAssistant_v3.13.7.apk",
-  "size": 64591510,
-  "notes": "3.13.7 更新：优先走自家服务器，GitHub 兜底；服务器断网时图片视频先存手机，恢复后自动补传。"
-}
+{"version": "3.14.0", "file": "YihangAssistant_v3.14.0.apk", "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.14.0/YihangAssistant_v3.14.0.apk", "size": 64591510, "notes": "3.14.0 更新：图片视频改存云端仓库，任何网络都能用；断网先存手机，联网自动补传。"}
