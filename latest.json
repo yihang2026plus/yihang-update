@@ -1,7 +1,7 @@
 {
-  "version": "3.13.4",
-  "file": "YihangAssistant_v3.13.4.apk",
-  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.13.4/YihangAssistant_v3.13.4.apk",
-  "size": 63546876,
-  "notes": "3.13.4 更新：抖音图片解析修复，媒体上传更稳，更新检测换新通道。"
+  "version": "3.13.5",
+  "file": "YihangAssistant_v3.13.5.apk",
+  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.13.5/YihangAssistant_v3.13.5.apk",
+  "size": 64797592,
+  "notes": "3.13.5 更新：\n1. 更新通道换到 GitHub，地址永久不变\n2. 服务器地址自动获取，手机换号不用管\n3. 国内网络被挡时自动走镜像"
 }
