@@ -1,7 +1,7 @@
 {
-  "version": "3.13.5",
-  "file": "YihangAssistant_v3.13.5.apk",
-  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.13.5/YihangAssistant_v3.13.5.apk",
-  "size": 64797592,
-  "notes": "3.13.5 更新：\n1. 更新通道换到 GitHub，地址永久不变\n2. 服务器地址自动获取，手机换号不用管\n3. 国内网络被挡时自动走镜像"
+  "version": "3.13.6",
+  "file": "YihangAssistant_v3.13.6.apk",
+  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.13.6/YihangAssistant_v3.13.6.apk",
+  "size": 64591510,
+  "notes": "3.13.6 更新：检测改走 GitHub 官方接口，安装包分段并发下载（实测快约6倍），镜像与自家服务器双通道兜底。"
 }
