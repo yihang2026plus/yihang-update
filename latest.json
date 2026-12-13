@@ -1,1 +1,1 @@
-{"version": "3.17.1", "file": "YihangAssistant_v3.17.1.apk", "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.17.1/YihangAssistant_v3.17.1.apk", "size": 63579676, "notes": "3.17.1 更新：群聊发视频/图片/文件全部打通。视频超限自动压缩（4K 也能压到5MB内，压缩时看进度框）；图片压到1MB内不补零，省流量、加载更快；任意文件一键传。"}
+{"version": "3.17.2", "file": "YihangAssistant_v3.17.2.apk", "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.17.2/YihangAssistant_v3.17.2.apk", "size": 63579676, "notes": "3.17.2 更新：图片/视频/文件改成多通道自动切换上传，谁通用谁，前面的挂了自动换下一个；装完第一次启动会自检各通道，能通的排前面；仓库从此不放任何媒体文件。"}
