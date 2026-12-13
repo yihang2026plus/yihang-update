@@ -1,0 +1,13 @@
+{
+  "ver": "20261214a",
+  "video_upload": true,
+  "image_max_mb": 1,
+  "video_max_mb": 5,
+  "admin_video_max_mb": 20,
+  "video_max_seconds": 120,
+  "retention_hours": 144,
+  "notice": "",
+  "ably_key": "",
+  "ably_prefix": "yh",
+  "min_version": "3.0.0"
+}
