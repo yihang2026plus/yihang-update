@@ -1,7 +1,7 @@
 {
-  "version": "3.21.44",
-  "file": "YihangAssistant_v3.21.44.apk",
-  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.21.44/YihangAssistant_v3.21.44.apk",
-  "size": 63628302,
-  "notes": "聊天输入栏不再贴底、设置入口完整可见"
+  "version": "3.21.45",
+  "file": "YihangAssistant_v3.21.45.apk",
+  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.21.45/YihangAssistant_v3.21.45.apk",
+  "size": 63628298,
+  "notes": "对方不在线时发的消息不再丢，进聊天页自动补齐；聊天输入栏与设置入口显示正常"
 }
