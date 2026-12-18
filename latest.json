@@ -1,1 +1,7 @@
-{"version": "3.17.2", "file": "YihangAssistant_v3.17.2.apk", "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.17.2/YihangAssistant_v3.17.2.apk", "size": 63579676, "notes": "3.17.2 更新：图片/视频/文件改成多通道自动切换上传，谁通用谁，前面的挂了自动换下一个；装完第一次启动会自检各通道，能通的排前面；仓库从此不放任何媒体文件。"}
+{
+  "version": "3.21.43",
+  "file": "YihangAssistant_v3.21.43.apk",
+  "url": "https://github.com/yihang2026plus/yihang-update/releases/download/v3.21.43/YihangAssistant_v3.21.43.apk",
+  "size": 63629645,
+  "notes": "修复了一些已知问题"
+}
